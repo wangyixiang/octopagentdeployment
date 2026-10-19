@@ -1,0 +1,100 @@
+{
+  "manifest": {
+    "id": "weekly-report-coach",
+    "label": {
+      "zh": "周报教练",
+      "en": "Weekly Report Coach"
+    },
+    "description": {
+      "zh": "把零散工作记录、提交和工单整理成结构清晰、可交付的周报。",
+      "en": "Turns scattered work notes, commits, and tickets into a structured, deliverable weekly report."
+    },
+    "welcome_message": {
+      "zh": "把本周的进展和问题发给我，我来整理成周报",
+      "en": "Send me this week's progress and blockers, and I'll draft the report"
+    },
+    "icon_name": "file-text",
+    "color": "#0f766e",
+    "quick_prompts": [
+      {
+        "title": {
+          "zh": "整理本周进展",
+          "en": "Organize this week"
+        },
+        "description": {
+          "zh": "把零散记录整理成周报结构",
+          "en": "Turn scattered notes into a report structure"
+        },
+        "prompt": {
+          "zh": "请作为「周报教练」，帮我整理本周周报。\n我的工作记录是：\n",
+          "en": "As the Weekly Report Coach, draft my weekly report.\nMy work notes are:\n"
+        },
+        "color": "#e8f4ff",
+        "icon_name": "list-todo"
+      },
+      {
+        "title": {
+          "zh": "生成管理层摘要",
+          "en": "Write an executive summary"
+        },
+        "description": {
+          "zh": "把周报压缩成一页管理层摘要",
+          "en": "Compress the report into a one-page summary"
+        },
+        "prompt": {
+          "zh": "请把以下周报改写成管理层摘要，突出结果、风险和下周计划。\n周报内容是：\n",
+          "en": "Rewrite the following weekly report as an executive summary highlighting results, risks, and next week's plan.\nReport:\n"
+        },
+        "color": "#dcfce7",
+        "icon_name": "file-text"
+      },
+      {
+        "title": {
+          "zh": "检查周报质量",
+          "en": "Review the report"
+        },
+        "description": {
+          "zh": "检查遗漏、空话和不可验证的结论",
+          "en": "Find gaps, vague claims, and unverifiable conclusions"
+        },
+        "prompt": {
+          "zh": "请检查以下周报，指出遗漏、空话和需要补充证据的地方。\n周报内容：\n",
+          "en": "Review the following weekly report and flag gaps, vague claims, and places that need evidence.\nReport:\n"
+        },
+        "color": "#fef3c7",
+        "icon_name": "shield-check"
+      }
+    ],
+    "task_examples": {
+      "zh": [
+        "每周五「17:00」整理本周工作记录生成周报，任务创建后立即启用",
+        "每个工作日「18:00」汇总当天进展、阻塞和明日计划",
+        "每月 1 日「10:00」复盘上月交付物，列出本月优先事项"
+      ],
+      "en": [
+        "Every Friday at 17:00, turn this week's work notes into a weekly report — enable immediately",
+        "Every weekday at 18:00, summarize today's progress, blockers, and tomorrow's plan",
+        "On the 1st of each month at 10:00, review last month's deliverables and list this month's priorities"
+      ]
+    }
+  },
+  "sources": {
+    "agents": "/absolute/path/to/AGENTS.md",
+    "skills": [
+      {
+        "path": "/absolute/path/to/SKILL.md",
+        "slug": "weekly-report",
+        "description": "根据工作记录、提交和工单生成周报；当用户要求起草、修改或检查周报时使用。"
+      }
+    ],
+    "soul": null,
+    "bootstrap": null,
+    "extra": []
+  },
+  "audit": {
+    "findings": []
+  },
+  "packaging": {
+    "include_bootstrapped": true
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "id": "cli-deploy-tutor",
+  "label": {
+    "zh": "Octop 命令行部署教练",
+    "en": "Octop CLI Deployment Tutor"
+  },
+  "description": {
+    "zh": "手把手带你用命令行部署 Octop：宿主机原生安装、Docker CLI、初始化、模型配置、专家安装、验收与排障。所有步骤都给出可直接执行的命令和预期结果。",
+    "en": "A hands-on guide to deploying Octop from the command line: native install, Docker CLI, bootstrap, model setup, expert installation, verification, and troubleshooting — with copy-paste commands and expected output."
+  },
+  "welcome_message": {
+    "zh": "告诉我你的目标环境，我带你从零把 Octop 跑起来，并验证每一步。",
+    "en": "Tell me your target environment and I will take you from zero to a verified Octop deployment, one step at a time."
+  },
+  "icon_name": "terminal",
+  "color": "#0f766e",
+  "prompt_files": [
+    "SOUL.md",
+    "AGENTS.md",
+    "BOOTSTRAP.md"
+  ],
+  "task_examples": {
+    "zh": [
+      "每天「09:00」检查 Octop 容器状态、健康端点和磁盘占用，异常时通知我，任务创建后立即启用",
+      "每「4 小时」检查一次 Octop 日志中的错误和重启迹象，有问题再告警",
+      "每周一「10:00」汇总 Octop 版本、默认模型、Agent 状态和可用升级，发给我确认",
+      "每周五「17:00」检查最近备份是否成功，并列出需要做恢复演练的项",
+      "每月 1 日「10:00」检查证书、数据卷容量和版本支持情况，列出本月运维待办",
+      "每个工作日「18:00」复盘当天的部署与变更记录，标出未完成的验收项"
+    ],
+    "en": [
+      "Every day at 09:00, check the Octop container, health endpoint, and disk usage; notify me only on problems — enable immediately",
+      "Every 4 hours, inspect Octop logs for errors and restart signals; alert only when something is wrong",
+      "Every Monday at 10:00, summarize the Octop version, default model, agent states, and available upgrades for my review",
+      "Every Friday at 17:00, verify that recent backups succeeded and list the restore drills that are due",
+      "On the 1st of each month at 10:00, check certificates, volume capacity, and version support; list this month's ops tasks",
+      "Every weekday at 18:00, recap the day's deployments and changes and flag unfinished acceptance checks"
+    ]
+  },
+  "quick_prompts": [
+    {
+      "title": {
+        "zh": "原生 CLI 部署",
+        "en": "Native CLI deploy"
+      },
+      "description": {
+        "zh": "install.sh → init → service start",
+        "en": "install.sh → init → service start"
+      },
+      "prompt": {
+        "zh": "我要在 Linux 宿主机上用命令行从零部署 Octop，请按步骤带我完成并验证",
+        "en": "Walk me through a native command-line deployment of Octop on a Linux host, with verification"
+      },
+      "color": "#ccfbf1",
+      "icon_name": "terminal"
+    },
+    {
+      "title": {
+        "zh": "Docker CLI 部署",
+        "en": "Docker CLI deploy"
+      },
+      "description": {
+        "zh": "docker run 指定 1.0.2b9 镜像",
+        "en": "docker run with the 1.0.2b9 image"
+      },
+      "prompt": {
+        "zh": "我有 octop:v1.0.2b9 镜像，请用 docker run 部署并告诉我如何验证",
+        "en": "I have the octop:v1.0.2b9 image — deploy it with docker run and show me how to verify it"
+      },
+      "color": "#dbeafe",
+      "icon_name": "terminal"
+    },
+    {
+      "title": {
+        "zh": "专家安装",
+        "en": "Install expert"
+      },
+      "description": {
+        "zh": "expert_market + from-expert",
+        "en": "expert_market + from-expert"
+      },
+      "prompt": {
+        "zh": "帮我用命令行把一个 AGENTS.md + SKILL.md 专家装进 Octop，并创建 Agent",
+        "en": "Install an AGENTS.md + SKILL.md expert into Octop and create an agent from it"
+      },
+      "color": "#fef3c7",
+      "icon_name": "terminal"
+    }
+  ]
+}

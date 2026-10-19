@@ -1,0 +1,84 @@
+{
+  "id": "example-expert",
+  "label": {
+    "zh": "示例专家",
+    "en": "Example Expert"
+  },
+  "description": {
+    "zh": "把用户的原始材料整理成结构清晰、可直接使用的交付物。替换本段为专家的真实工作流和价值。",
+    "en": "Turns raw user material into a structured, ready-to-use deliverable. Replace this with the expert's real workflow and value."
+  },
+  "welcome_message": {
+    "zh": "把材料和目标发给我，我来整理成可交付结果",
+    "en": "Send me your material and goal, and I'll turn it into a deliverable"
+  },
+  "icon_name": "sparkles",
+  "color": "#0f766e",
+  "prompt_files": [
+    "SOUL.md",
+    "AGENTS.md",
+    "BOOTSTRAP.md"
+  ],
+  "quick_prompts": [
+    {
+      "title": {
+        "zh": "整理现有材料",
+        "en": "Organize existing material"
+      },
+      "description": {
+        "zh": "把零散内容整理成清晰结构",
+        "en": "Turn scattered content into a clear structure"
+      },
+      "prompt": {
+        "zh": "请作为「示例专家」，帮我整理以下材料。\n我的材料是：\n",
+        "en": "As the Example Expert, organize the following material.\nMy material is:\n"
+      },
+      "color": "#e8f4ff",
+      "icon_name": "list-todo"
+    },
+    {
+      "title": {
+        "zh": "生成交付物",
+        "en": "Create a deliverable"
+      },
+      "description": {
+        "zh": "根据目标输出完整成果",
+        "en": "Produce a complete result from the goal"
+      },
+      "prompt": {
+        "zh": "请作为「示例专家」，帮我完成以下交付物。\n我的目标、受众和约束是：\n",
+        "en": "As the Example Expert, create the following deliverable.\nMy goal, audience, and constraints are:\n"
+      },
+      "color": "#dcfce7",
+      "icon_name": "file-text"
+    },
+    {
+      "title": {
+        "zh": "检查与改进",
+        "en": "Review and improve"
+      },
+      "description": {
+        "zh": "找出问题并给出修改版本",
+        "en": "Find issues and provide a revised version"
+      },
+      "prompt": {
+        "zh": "请作为「示例专家」，检查以下内容并给出改进版本。\n待检查内容是：\n",
+        "en": "As the Example Expert, review the following and provide an improved version.\nContent to review:\n"
+      },
+      "color": "#fef3c7",
+      "icon_name": "shield-check"
+    }
+  ],
+  "task_examples": {
+    "zh": [
+      "每天「09:00」整理昨日新增材料，生成一份摘要，任务创建后立即启用",
+      "每周一「10:00」汇总上周交付物和待跟进项，发给我确认",
+      "每月 1 日「10:00」复盘上月结果，列出本月优先事项"
+    ],
+    "en": [
+      "Every day at 09:00, summarize the material added yesterday — enable immediately",
+      "Every Monday at 10:00, recap last week's deliverables and open follow-ups for my review",
+      "On the 1st of each month at 10:00, review last month's results and list this month's priorities"
+    ]
+  }
+}
